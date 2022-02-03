@@ -7,6 +7,10 @@ During the deployment of such solutions, the child flows must be activated befor
 Also as a developer, it is important to know the impact of modifying an existing flow: which parent flow will be impacted?
 
 So this is what I provide : 
+![](https://github.com/sergeluca/PowerPlatform-Which-flow-calls-which-flow/blob/main/Images/flowcallsflow.jpg)
+
+
+
 
 
 
