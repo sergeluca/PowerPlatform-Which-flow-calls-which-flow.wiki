@@ -26,6 +26,8 @@ The other picture illustrates the parent flow of a specific flow: as you can see
 
 ## How can you install this utility ?
 
+Watch the following video.
+
 
 
 
